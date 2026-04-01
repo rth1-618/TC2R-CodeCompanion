@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+corpus-env
 
 # Distribution / packaging
 .Python
